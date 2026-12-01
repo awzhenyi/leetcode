@@ -5,7 +5,7 @@ tags:
 
 https://leetcode.com/problems/word-search
 
-1. hint of backtracking for visited set since the search will not be on shortest path. Hence usual bfs with only additions to visited will not work
+- hint of backtracking for visited set since the search will not be on shortest path. Hence usual bfs with only additions to visited will not work
 
 ```python
 
