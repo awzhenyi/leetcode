@@ -22,9 +22,9 @@ jobs:
         with:
           cache-dependency-path: src/my-website/package-lock.json
           node-version: 22
-          cache: yarn
+          cache: npm
 
       - name: Install dependencies
-        run: yarn install --frozen-lockfile
+        run: npm ci
       - name: Test build website
-        run: yarn build
+        run: npm run build
