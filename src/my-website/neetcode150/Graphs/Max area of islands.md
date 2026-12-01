@@ -16,7 +16,7 @@ class Solution:
         def dfs(r, c):
             grid[r][c] = 0
             area = 1
-            for _r, _c in [(r + 1, c), (r - 1, c), (r, c - 1), (r, c + 1)]:
+            for _r, _c in [(r + 1, c), (r - 1, c), (r, c - 1), (r, c + 1)]:``
                 if 0 <= _r < ROWS and 0 <= _c < COLS and grid[_r][_c] == 1:
                     area += dfs(_r, _c)
             return area

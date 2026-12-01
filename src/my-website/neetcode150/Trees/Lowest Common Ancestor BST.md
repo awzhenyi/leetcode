@@ -25,8 +25,8 @@ class Solution:
                 root = root.right
             else:
                 return root
-# Time Complexity: O()
-# Space Complexity: O()
+# Time Complexity: O(N)
+# Space Complexity: O(N)
 ```
 
 https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree

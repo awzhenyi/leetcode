@@ -28,12 +28,14 @@
    ```markdown
    ---
    tags:
-    - [Difficulty]
+    - [Difficulty] (as per the question in the leetcode link provided)
    ---
    
    [LeetCode URL]
    
-   [Solution code exactly as provided, preserving all comments including time/space complexity]
+   [Explanation of solution, key points to solve, problem understanding]
+
+   [Solution code exactly as provided, preserving all comments]
    ```
 
 4. **After file creation**, automatically execute the `solution.md` command on the newly created file to:

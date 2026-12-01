@@ -81,6 +81,6 @@ class Solution:
             prev = curr
             curr = curr.right
         return True
-# Time Complexity: O()
-# Space Complexity: O()
+# Time Complexity: O(N)
+# Space Complexity: O(H) for the stack, where H is tree height (`O(log N)` if balanced, `O(N)` if skewed)
 ```

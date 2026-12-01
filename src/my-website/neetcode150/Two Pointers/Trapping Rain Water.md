@@ -1,37 +1,24 @@
 https://leetcode.com/problems/trapping-rain-water/
 
 Two pointers
+- key point: notice that we can first compute the border height (l vs r) since we already have the min of the running max of left and right at either point. Then we slowly move inward -> eventually we will compute for all points of heights as well.
 ```python
 class Solution:
     def trap(self, height: List[int]) -> int:
-        #using two pointers i and j on indices 1 and n-1
-        l = 1
-        r = len(height) - 2
-        
-        #initialising leftmax to the leftmost bar and rightmax to the rightmost bar
-        lmax = height[0]
-        rmax = height[-1] 
-        ans = 0
-
-        while l <= r:
-            # check lmax and rmax for current l, r positions
-            if height[l] > lmax:
-                lmax = height[l]
-            if height[r] > rmax:
-                rmax = height[r]
-            
-            #fill water upto lmax level for index l and move l to the right
-            if lmax <= rmax:
-                ans += lmax - height[l]
+        l, r = 0, len(height) - 1
+        left_max = 0
+        right_max = 0
+        total = 0
+        while l < r:
+            left_max = max(left_max, height[l])
+            right_max = max(right_max, height[r])
+            if left_max < right_max:
+                total += left_max - height[l]
                 l += 1
-				
-            #fill water upto rmax level for index j and move j to the left
             else:
-                ans += rmax - height[r]
+                total += right_max - height[r]
                 r -= 1
-                
-        return ans
-
+        return total
 
 # Time Complexity: O(N)
 # Space Complexity: O(1)

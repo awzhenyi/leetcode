@@ -1,5 +1,7 @@
 ---
+sidebar_label: Binary Search
 sidebar_position: 1
+slug: binary-search
 tags:
  - Easy
 ---
